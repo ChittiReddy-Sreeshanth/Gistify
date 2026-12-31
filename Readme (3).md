@@ -54,7 +54,7 @@ The application provides three summary styles — **Concise, Analytical, and Com
 The dashboard provides document upload, text input, summary-style selection, and access to recent summaries.
 
 <div align="center">
-  <img src="docs/images/dashboard.png" alt="Gistify dashboard with document upload and summary style selection" width="95%" />
+  ![Gistify dashboard with document upload and summary style selection](./docs/images/dashboard.png)
 </div>
 
 ### 2. Generated Summary and Interactive Q&A
@@ -62,7 +62,7 @@ The dashboard provides document upload, text input, summary-style selection, and
 The result view displays the generated summary, advantages, disadvantages, and a chat interface for asking document-specific questions.
 
 <div align="center">
-  <img src="docs/images/summary-and-qa.png" alt="Gistify generated summary and document question-answering interface" width="95%" />
+  ![Gistify generated summary and document question-answering interface](./docs/images/summary-and-qa.png)
 </div>
 
 ## 🏗️ System Architecture
@@ -75,7 +75,7 @@ The application is organized into four main parts:
 - **Data and Retrieval Layer:** MongoDB stores user and summary records, Cloudinary stores uploaded files, and ChromaDB stores document embeddings for semantic retrieval.
 
 <div align="center">
-  <img src="docs/images/architecture.png" alt="Gistify architecture showing React frontend, Flask and Express backend, MongoDB, and RAG with FLAN-T5 and ChromaDB" width="95%" />
+  ![Gistify architecture showing React frontend, Flask and Express backend, MongoDB, and RAG with FLAN-T5 and ChromaDB](./docs/images/architecture.png)
 </div>
 
 ## 🧠 How the RAG Pipeline Works
